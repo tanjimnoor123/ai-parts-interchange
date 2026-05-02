@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-parts-interchange"
+version = "0.1.0"
+description = "GraphRAG automotive part interchange (Toyota, Honda, Acura, Lexus)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.scripts]
+parts-load-graph = "interchange.scripts.load_graph:main"
+parts-index-manuals = "interchange.scripts.index_manuals:main"
+parts-ui = "interchange.scripts.run_ui:main"
+parts-verify-env = "interchange.scripts.verify_env:main"

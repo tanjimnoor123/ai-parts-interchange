@@ -1,0 +1,52 @@
+[
+  {
+    "id": "gq_001",
+    "natural_language": "Which alternator fits a 2019 Toyota Camry LE?",
+    "expected_behavior": "Returns part TOY-ALT-1042103510 (or equivalent row) linked via FITS for vehicle_id containing 2019|Toyota|Camry."
+  },
+  {
+    "id": "gq_002",
+    "natural_language": "What Lexus ES350 alternator is interchangeable with Toyota Camry?",
+    "expected_behavior": "INTERCHANGEABLE_WITH edge between Toyota alternator and LEX-ALT-1042103511 with Tier 1 delta."
+  },
+  {
+    "id": "gq_003",
+    "natural_language": "List Honda Accord Sport alternators in the graph.",
+    "expected_behavior": "Returns HON-ALT-31100RNAA01 fitment for 2018 Honda Accord Sport."
+  },
+  {
+    "id": "gq_004",
+    "natural_language": "Which Acura TLX alternator crosses with Honda?",
+    "expected_behavior": "Shows interchange edge between ACU-ALT-31100RYEA01 and HON-ALT-31100RNAA01."
+  },
+  {
+    "id": "gq_005",
+    "natural_language": "Compare brake pads for Lexus ES350 vs Toyota Camry.",
+    "expected_behavior": "Tier 1 or close tier between TOY-BRK and LEX-BRK interchange pair."
+  },
+  {
+    "id": "gq_006",
+    "natural_language": "Upstream oxygen sensor for 2018 Toyota RAV4.",
+    "expected_behavior": "Returns TOY-O2-8946733140 connected via FITS."
+  },
+  {
+    "id": "gq_007",
+    "natural_language": "Find interchangeable Honda Civic upstream oxygen sensor alternatives.",
+    "expected_behavior": "Graph returns Honda sensor row; manual vector hits optional."
+  },
+  {
+    "id": "gq_008",
+    "natural_language": "Show all categories seeded in the graph.",
+    "expected_behavior": "Alternator, Brake pad (front), Oxygen sensor (upstream)."
+  },
+  {
+    "id": "gq_009",
+    "natural_language": "Manual retrieval smoke test for wiring warnings.",
+    "expected_behavior": "If manuals indexed, vector search returns snippets with page metadata."
+  },
+  {
+    "id": "gq_010",
+    "natural_language": "Verification consistency check.",
+    "expected_behavior": "Verifier runs when GOOGLE_API_KEY set; returns caveats when LLM unavailable."
+  }
+]

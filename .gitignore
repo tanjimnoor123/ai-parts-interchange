@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+env/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Secrets and local config
+.env
+.env.save
+.env.*
+!.env.example
+
+# Neo4j Aura credential exports (never commit)
+Neo4j-*-Created-*.txt
+
+# Generated / large local data
+data/chroma/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+*.swp
